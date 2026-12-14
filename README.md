@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/04_love-code-saju-mbti_16x9.jpg" alt="love-code-saju-mbti" width="100%" />
+</p>
+
 # 러브코드
 
 따뜻한 관계 도감과 한 화면 입력, Release BERT의 16유형 분류, LangChain/OpenAI 해설을 제공합니다.
